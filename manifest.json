@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "听译 · YouTube 中文配音与字幕",
+  "version": "1.2.4",
+  "description": "自动选用中文音轨和简体字幕，缺少中文音轨时用普通话朗读翻译字幕。",
+  "permissions": ["storage", "tts"],
+  "minimum_chrome_version": "116",
+  "content_security_policy": {"extension_pages": "script-src 'self'; object-src 'none'; connect-src 'self'"},
+  "background": {"service_worker": "voice.js"},
+  "action": {"default_popup": "popup.html", "default_title": "听译"},
+  "content_scripts": [{"matches": ["https://www.youtube.com/*", "https://m.youtube.com/*"], "js": ["bridge.js"], "world": "MAIN", "run_at": "document_start"}, {"matches": ["https://www.youtube.com/*", "https://m.youtube.com/*"], "js": ["player.js"], "run_at": "document_idle"}]
+}

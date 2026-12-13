@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>听译 · 声音</title>
+<style>
+*{box-sizing:border-box}body{margin:0;width:360px;background:#fafaf7;color:#153b3b;font:14px/1.5 "Microsoft YaHei",sans-serif}
+header{background:#123e41;color:white;padding:15px 20px 13px}h1{font:600 23px/1.2 "Microsoft YaHei";letter-spacing:3px;margin:0}small{font-size:11px;color:#c1e2da;letter-spacing:1px}#status{color:#c9f2e8;margin-top:8px;font-size:12px}
+.row,label{display:flex;align-items:center;justify-content:space-between}main{padding:12px 20px 15px}label{gap:7px;margin:9px 0}.row>label{margin:0}
+hr{border:0;border-top:1px solid #d7e4df;margin:12px 0}input{margin:0;accent-color:#087970;cursor:pointer}
+input[type=checkbox]{appearance:none;width:34px;height:20px;background:#afbfbe;border-radius:20px;padding:3px}input:checked{background:#139582}input[type=checkbox]:before{display:block;content:"";width:14px;height:14px;border-radius:50%;background:white}input:checked:before{transform:translateX(14px)}
+select,button{border-radius:6px;background:white;border:1px solid #c9dad4;padding:8px;color:#144849;font:inherit;cursor:pointer}button:hover{background:#e5f2ef}select{width:72%}#demo{background:#086a62;color:white;padding:8px 15px}input[type=range]{width:160px}output{min-width:46px;text-align:right;color:#08685f;font-weight:bold}p{font-size:12px;color:#516966;margin:6px 0}#source{color:#065e59}#note{font-size:12px;color:#944826;white-space:pre-wrap}
+footer{display:flex;justify-content:space-between}footer button,#setup{font-size:12px;padding:6px 9px}#setup{border:0;background:none;color:#07685d;text-decoration:underline}b{font-size:13px}#info{font-size:11px;margin:9px 0 0}button:disabled{opacity:.6}input:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid #f5af61}
+</style>
+<header><div class="row"><h1>听译</h1><small>中文配音　1.2</small><input type="checkbox" id="enabled" aria-label="自动听译"></div><div id="status" role="status">正在检查视频…</div></header>
+<main>
+<div class="row"><label>自动中文配音<input type="checkbox" id="dub"></label><label>显示中文字幕<input type="checkbox" id="subs"></label></div>
+<hr>
+<div class="row"><b>配音音色</b></div>
+<div class="row"><select id="voice" aria-label="配音音色"></select><button id="demo">试听</button></div>
+<p id="source"></p><div id="note" role="status"></div>
+<label>朗读语速<input type="range" id="rate" min=".7" max="1.6" step=".05"><output id="speed"></output></label>
+<label>保留原声<input type="range" id="duck" min="0" max="100"><output id="percent"></output></label>
+<hr>
+<footer><button id="retry">重新检测</button><button id="import">导入中文字幕</button><button id="clear">恢复自动字幕</button></footer>
+<p id="info">优先播放视频自带的中文音轨。合成配音由 AI 生成。网络音色会把朗读文字发给对应的语音服务。</p>
+</main><script src="palette.js"></script><script src="popup.js"></script></html>
