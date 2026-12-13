@@ -2,7 +2,9 @@
 
 在 Chrome 里看外语视频时，听译会优先选择视频已有的中文音轨。没有中文音轨时，它会尝试获取中文字幕，用浏览器提供的中文音色朗读。中文原声视频会尽量保留原声。
 
-**v1.2.4** · 桌面版 Chrome 116 或更高版本 · Manifest V3 · 无需 API 密钥 · 无需构建
+**v1.2.4** · 桌面版 Chrome 116 或更高版本 · Manifest V3 · 免费使用 · 无需构建
+
+`无需 API 密钥` · `OpenAI API 调用次数：0` · `OpenAI 额度消耗：0`
 
 [下载 v1.2.4 安装包](https://github.com/yunyan5556-web/YTChinese/releases/download/v1.2.4/YTChinese-1.2.4.zip) · [隐私与权限](PRIVACY.md) · [版本记录](CHANGELOG.md) · [反馈与贡献](CONTRIBUTING.md)
 
